@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecuaciones - Actividad evaluativa</title>
+    <source><link rel="stylesheet" href="styles.css"></source>
+</head>
+<body>
+    <div class="container">
+        <div id="introScreen" class="intro-screen">
+            <h2>🎓 Evaluación de Ecuaciones - Grado 11</h2>
+            <p><strong>¡Bienvenido al desafío de ecuaciones avanzadas!</strong></p>
+            <p>Esta evaluación pondrá a prueba tus conocimientos sobre:</p>
+            <ul>
+                <li>📏 Ecuaciones lineales</li>
+                <li>📐 Ecuaciones cuadráticas (factorización y fórmula general)</li>
+                <li>🔢 Ecuaciones con fracciones</li>
+                <li>📊 Ecuaciones exponenciales simples</li>
+                <li>📈 Sistemas de ecuaciones lineales</li>
+            </ul>
+            <p><strong>⏰ Tienes 5 minutos para completar las 7 preguntas.</strong></p>
+            <p>Puedes usar pistas si lo necesitas. ¡Mucha suerte!</p>
+            <button class="start-btn" onclick="startEvaluation()">🚀 Comenzar Evaluación</button>
+        </div>
+
+        <div id="mainContent" class="hidden">
+            <header>
+                <h1>🎓 Evaluación Ecuaciones</h1>
+                <p class="subtitle">Grado 11</p>
+            </header>
+
+            <div class="timer-container">
+                <h3 style="margin-bottom: 10px; color: #1565c0;">⏱️ Tiempo Restante</h3>
+                <div class="timer-display" id="timerDisplay">05:00</div>
+            </div>
+
+            <div class="progress-container">
+            <h3 style="margin-bottom: 10px; color: #1565c0;">Tu Progreso de Aprendizaje</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill">0%</div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="card">
+                <div class="theory-panel">
+                    <h3><span class="icon">💡</span>Construye tu Conocimiento</h3>
+                    <p id="theoryText">Bienvenido a esta actividad donde TÚ eres el protagonista de tu aprendizaje. Cada ecuación es un problema real que te invita a pensar, explorar y descubrir. Recuerda: equivocarse es parte del proceso de aprender.</p>
+                </div>
+
+                <div class="score-panel">
+                    <h3 style="color: #1565c0;">📊 Tu Desempeño</h3>
+                    <div class="score-display" id="scoreDisplay">0/7</div>
+                    <p style="color: #1976d2;">Respuestas correctas</p>
+                </div>
+
+                <div class="connection-panel" id="connectionPanel">
+                    <h4><span class="icon">🌐</span>Conexión con el Mundo Real</h4>
+                    <p id="connectionText">Las ecuaciones no son solo símbolos abstractos. Son herramientas para resolver problemas en ingeniería, economía, ciencias y tecnología.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div id="questionContainer">
+                    <!-- Las preguntas se cargarán aquí dinámicamente -->
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-primary" id="checkBtn" disabled>Verificar Respuesta</button>
+                    <button class="btn btn-secondary" id="nextBtn" style="display: none;">Siguiente Pregunta</button>
+                    <button class="btn btn-primary" id="hintBtn">💡 Obtener Pista</button>
+                </div>
+
+                <div class="feedback-box" id="feedbackBox">
+                    <div class="feedback-title" id="feedbackTitle"></div>
+                    <div class="feedback-text" id="feedbackText"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="final-results" id="finalResults">
+            <div class="celebration" id="celebrationEmoji">🎉</div>
+            <h2 style="color: #1565c0; margin-bottom: 20px;">¡Has Completado la Actividad!</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="finalScore">0</div>
+                    <div>Respuestas Correctas</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="finalPercentage">0%</div>
+                    <div>Porcentaje de Logro</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="hintsUsed">0</div>
+                    <div>Pistas Utilizadas</div>
+                </div>
+            </div>
+
+            <div class="reflection-area">
+                <h3 style="color: #1565c0; margin-bottom: 15px;">🤔 Reflexión Metacognitiva</h3>
+                <p style="margin-bottom: 10px;">¿Qué estrategias te ayudaron a resolver las ecuaciones? ¿Qué aprendiste sobre tu proceso de pensamiento?</p>
+                <textarea id="reflectionText" placeholder="Escribe tu reflexión aquí..."></textarea>
+                <button class="btn btn-primary" style="margin-top: 10px;" onclick="saveReflection()">Guardar Reflexión</button>
+            </div>
+
+            <button class="btn btn-primary" style="margin-top: 30px;" onclick="restartActivity()">🔄 Reintentar Actividad</button>
+        </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
